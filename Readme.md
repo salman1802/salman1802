@@ -3,14 +3,13 @@
 </p>
 
 <p align="center">
-  <a href="https://its-me.in">
-    <img src="https://readme-typing-svg.demolab.com/?lines=I+build+AI-powered+SaaS+that+ships+to+production;RAG+assistants+%E2%80%A2+AI+coaches+%E2%80%A2+voice+%26+avatars;Node.js+%E2%80%A2+Laravel+%E2%80%A2+Next.js+%E2%80%A2+LLMs&font=Fira+Code&center=true&vCenter=true&width=560&height=40&size=18&color=2C9CDB&pause=1200" alt="I build AI-powered SaaS that ships to production" />
+  <a href="https://www.linkedin.com/in/salman-ansari-861b4819a">
+    <img src="https://readme-typing-svg.demolab.com/?lines=I+build+AI-powered+SaaS+that+ships+to+production;RAG+assistants+%E2%80%A2+AI+coaches+%E2%80%A2+voice+%26+avatars;Node.js+%E2%80%A2+Laravel+%E2%80%A2+Next.js+%E2%80%A2+LLMs;Linux+servers+%E2%80%A2+AWS+%E2%80%A2+Nginx+%E2%80%A2+Apache&font=Fira+Code&center=true&vCenter=true&width=560&height=40&size=18&color=2C9CDB&pause=1200" alt="I build AI-powered SaaS that ships to production" />
   </a>
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/salman-ansari-861b4819a"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://its-me.in"><img src="https://img.shields.io/badge/Portfolio%20%26%20Blog-its--me.in-111827?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
   <a href="mailto:salman.ansari.1253218@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://twitter.com/SalmanFarsi1253"><img src="https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white" alt="X"/></a>
 </p>
@@ -24,7 +23,8 @@ I lead the web team at **[iRoid Solutions](https://iroidsolutions.com/)** in Sur
 - 🤖 **6 years** shipping SaaS for clients in Singapore, the USA, Australia, Germany and the Middle East
 - 🧠 Production **generative AI**: RAG knowledge assistants, conversational AI coaches with voice and talking avatars, AI interview coaching, AI quiz and content generation, OCR pipelines
 - 🏗️ **1,600+ commits** to STRIVE, an AI performance platform; cut one page in another SIT app from **54.8 s to 1.4 s**
-- 🛡️ I own the deploys: AWS, Linux hardening, Nginx, PM2, Docker, and VAPT fixes for university and enterprise apps
+- 🖥️ **System administrator** for company and client servers: Linux (Ubuntu, CentOS), Apache, Nginx, SSL, backups and hardening
+- ☁️ Run workloads on **AWS, DigitalOcean, Contabo, Hetzner** and **cPanel / hPanel** hosting, plus VAPT fixes for university and enterprise apps
 - 📦 Author of open-source **Laravel packages** with 360+ installs on Packagist
 
 ---
@@ -74,6 +74,23 @@ I lead the web team at **[iRoid Solutions](https://iroidsolutions.com/)** in Sur
   <img src="https://img.shields.io/badge/MCP%20servers-4B5563?style=for-the-badge&logo=modelcontextprotocol&logoColor=white" alt="MCP servers"/>
 </p>
 
+**Servers and cloud**
+
+<p>
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/>
+  <img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" alt="Ubuntu"/>
+  <img src="https://img.shields.io/badge/CentOS-262577?style=for-the-badge&logo=centos&logoColor=white" alt="CentOS"/>
+  <img src="https://img.shields.io/badge/Apache-D22128?style=for-the-badge&logo=apache&logoColor=white" alt="Apache"/>
+  <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" alt="Nginx"/>
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="AWS"/>
+  <img src="https://img.shields.io/badge/DigitalOcean-0080FF?style=for-the-badge&logo=digitalocean&logoColor=white" alt="DigitalOcean"/>
+  <img src="https://img.shields.io/badge/Hetzner-D50C2D?style=for-the-badge&logo=hetzner&logoColor=white" alt="Hetzner"/>
+  <img src="https://img.shields.io/badge/Contabo-1F6FB5?style=for-the-badge&logoColor=white" alt="Contabo"/>
+  <img src="https://img.shields.io/badge/cPanel-FF6C2C?style=for-the-badge&logo=cpanel&logoColor=white" alt="cPanel"/>
+  <img src="https://img.shields.io/badge/hPanel-673DE6?style=for-the-badge&logo=hostinger&logoColor=white" alt="hPanel"/>
+  <img src="https://img.shields.io/badge/Let's%20Encrypt-003A70?style=for-the-badge&logo=letsencrypt&logoColor=white" alt="Let's Encrypt"/>
+</p>
+
 **Engineering**
 
 <p>
@@ -94,13 +111,5 @@ I lead the web team at **[iRoid Solutions](https://iroidsolutions.com/)** in Sur
 | [**laravel-javascript-router**](https://github.com/salman1802/laravel-javascript-router) | Use Laravel named routes from JavaScript |
 | [**laravelpwa**](https://github.com/salman1802/pwaPackage) | Turn a Laravel app into an installable PWA |
 | [**git-code-reviewer**](https://github.com/salman1802/git-code-reviewer) | Automated code review for git changes |
-
----
-
-### ✍️ From the blog
-
-- [Mastering AWS: launching an Ubuntu EC2 instance for web hosting](https://its-me.in/blog/mastering-aws-step-by-step-guide-to-launching-an-ubuntu-ec2-instance-for-web-hosting)
-- [Implementing Stripe subscriptions with webhooks in Laravel](https://its-me.in/blog/implementing-stripe-subscriptions-with-webhooks-in-laravel)
-- [Access and refresh tokens with Laravel Passport](https://its-me.in/blog/generating-access-tokens-and-refresh-tokens-with-laravel-passport)
 
 <img src="./assets/footer.svg" width="100%" alt="Thanks for visiting" />
