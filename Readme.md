@@ -24,7 +24,7 @@ I lead the web team at **[iRoid Solutions](https://iroidsolutions.com/)** in Sur
 - 🧠 Production **generative AI**: RAG knowledge assistants, conversational AI coaches with voice and talking avatars, AI interview coaching, AI quiz and content generation, OCR pipelines
 - 🏗️ **1,600+ commits** to STRIVE, an AI performance platform; cut one page in another SIT app from **54.8 s to 1.4 s**
 - 🖥️ **System administrator** for company and client servers: Linux (Ubuntu, CentOS), Apache, Nginx, SSL, backups and hardening
-- ☁️ Run workloads on **AWS, DigitalOcean, Contabo, Hetzner** and **cPanel / hPanel** hosting, plus VAPT fixes for university and enterprise apps
+- ☁️ Run workloads on **AWS, DigitalOcean, Contabo, Hetzner, Deutsche Telekom** and **cPanel / hPanel** hosting, plus VAPT fixes for university and enterprise apps
 - 📦 Author of open-source **Laravel packages** with 360+ installs on Packagist
 
 ---
@@ -86,6 +86,7 @@ I lead the web team at **[iRoid Solutions](https://iroidsolutions.com/)** in Sur
   <img src="https://img.shields.io/badge/DigitalOcean-0080FF?style=for-the-badge&logo=digitalocean&logoColor=white" alt="DigitalOcean"/>
   <img src="https://img.shields.io/badge/Hetzner-D50C2D?style=for-the-badge&logo=hetzner&logoColor=white" alt="Hetzner"/>
   <img src="https://img.shields.io/badge/Contabo-1F6FB5?style=for-the-badge&logoColor=white" alt="Contabo"/>
+  <img src="https://img.shields.io/badge/Deutsche%20Telekom-E20074?style=for-the-badge&logo=deutschetelekom&logoColor=white" alt="Deutsche Telekom"/>
   <img src="https://img.shields.io/badge/cPanel-FF6C2C?style=for-the-badge&logo=cpanel&logoColor=white" alt="cPanel"/>
   <img src="https://img.shields.io/badge/hPanel-673DE6?style=for-the-badge&logo=hostinger&logoColor=white" alt="hPanel"/>
   <img src="https://img.shields.io/badge/Let's%20Encrypt-003A70?style=for-the-badge&logo=letsencrypt&logoColor=white" alt="Let's Encrypt"/>
