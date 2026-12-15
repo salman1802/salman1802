@@ -31,32 +31,80 @@ I lead the web team at **[iRoid Solutions](https://iroidsolutions.com/)** in Sur
 
 ---
 
+### 📈 Impact at a glance
+
+<table>
+  <tr>
+    <td align="center"><h3>9,500+</h3>commits</td>
+    <td align="center"><h3>100+</h3>repositories</td>
+    <td align="center"><h3>40+</h3>products shipped</td>
+    <td align="center"><h3>6</h3>live mobile apps</td>
+    <td align="center"><h3>80,000+</h3>end users</td>
+  </tr>
+</table>
+
+<sub>From my git history, 2021 to 2026: 2,400+ feature commits and 1,700+ bug-fix commits across company, client and personal repos.</sub>
+
+#### 🧩 Problem-solving highlights
+
+- ⚡ **97% faster page:** cut a Thinking Gym (SIT) page from **54.8 s to 1.4 s** by removing 53,000+ N+1 queries per request
+- 🔐 **Pentest to production:** closed VAPT/WAPT findings for Singapore Institute of Technology apps and got LTI single sign-on from D2L working behind Cloudflare and Apache proxies
+- 🧱 **Built for parallel teams:** designed a modular ERP where department modules talk only through a core kernel, so several developers ship at once
+- 🤖 **AI that pays for itself:** added AI-credit metering and per-company model choice (OpenAI, Claude, Gemini) so each tenant's AI usage is tracked and billed
+- 🚀 **Zero-touch releases:** GitHub Actions pipelines that build, migrate, deploy and roll back on every push
+
+---
+
 ### 🚀 AI products I've built
 
-| Product | What it does | AI inside |
-|---|---|---|
-| [**STRIVE Performance System**](https://blue-elephants-solutions.com/wp/product-page-strive/) | Links employee training to business KPIs | AI quiz and content generation, auto-translation, impact analysis |
-| [**AI Knowledge Assistant**](https://blue-elephants-solutions.com/wp/product-page-ai-knowledge-assistant/) | Answers questions from company documents and websites | RAG, vector search, source citations, OpenAI or Mistral |
-| [**Communicaid**](https://communicaid.singaporetech.edu.sg) | Communication coaching for Singapore Institute of Technology students | AI feedback on meeting transcripts against rubrics, analytics, LTI SSO |
-| [**AI Conversation Coach**](https://blue-elephants-solutions.com/wp/product-page-ai-conversation-coach/) | Practice sales, feedback and healthcare conversations | AI personas, voice in and out, D-ID talking avatars |
-| [**AI Job Interview Coach**](https://blue-elephants-solutions.com/wp/ai-job-interview-coach/) | Mock interviews for students and young professionals | 12 AI hiring-manager personas, instant feedback |
-| [**Knowledge Gym**](https://blue-elephants-solutions.com/wp/product-page-knowledge-gym/) | Gamified micro-learning for workforce training | AI spaced learning, AI content generation |
+| Product | What it does | AI inside | Get the app |
+|---|---|---|---|
+| [**STRIVE Performance System**](https://blue-elephants-solutions.com/wp/product-page-strive/) | Links employee training to business KPIs | AI quiz and content generation, auto-translation, impact analysis | Web |
+| [**AI Knowledge Assistant**](https://blue-elephants-solutions.com/wp/product-page-ai-knowledge-assistant/) | Answers questions from company documents and websites | RAG, vector search, source citations, OpenAI or Mistral | <a href="https://apps.apple.com/us/app/ai-knowledge-assistant/id6470811516"><img src="https://img.shields.io/badge/App%20Store-0D96F6?style=flat-square&logo=appstore&logoColor=white" alt="App Store"/></a> <a href="https://play.google.com/store/apps/details?id=com.app.bes_ai_assistant"><img src="https://img.shields.io/badge/Google%20Play-414141?style=flat-square&logo=googleplay&logoColor=white" alt="Google Play"/></a> |
+| [**Communicaid**](https://communicaid.singaporetech.edu.sg) | Communication coaching for Singapore Institute of Technology students | AI feedback on meeting transcripts against rubrics, analytics, LTI SSO | Web (SIT LMS) |
+| [**AI Conversation Coach**](https://blue-elephants-solutions.com/wp/product-page-ai-conversation-coach/) | Practice sales, feedback and healthcare conversations | AI personas, voice in and out, D-ID talking avatars | <a href="https://apps.apple.com/us/app/ai-conversation-coach/id6471813364"><img src="https://img.shields.io/badge/App%20Store-0D96F6?style=flat-square&logo=appstore&logoColor=white" alt="App Store"/></a> <a href="https://play.google.com/store/apps/details?id=com.mobile.bes_ai_coach"><img src="https://img.shields.io/badge/Google%20Play-414141?style=flat-square&logo=googleplay&logoColor=white" alt="Google Play"/></a> |
+| [**AI Job Interview Coach**](https://blue-elephants-solutions.com/wp/ai-job-interview-coach/) | Mock interviews for students and young professionals | 12 AI hiring-manager personas, instant feedback | <a href="https://apps.apple.com/sg/app/ai-job-interview-coach/id6448257832"><img src="https://img.shields.io/badge/App%20Store-0D96F6?style=flat-square&logo=appstore&logoColor=white" alt="App Store"/></a> <a href="https://play.google.com/store/apps/details?id=com.ai_based_interview.mobile.app"><img src="https://img.shields.io/badge/Google%20Play-414141?style=flat-square&logo=googleplay&logoColor=white" alt="Google Play"/></a> |
+| [**AI Job Interview Coach Pro**](https://blue-elephants-solutions.com/wp/ai-job-interview-coach/) | Pro version with facial animation | AI personas with animated faces | <a href="https://apps.apple.com/sg/app/ai-job-interview-coach-pro/id6463219898"><img src="https://img.shields.io/badge/App%20Store-0D96F6?style=flat-square&logo=appstore&logoColor=white" alt="App Store"/></a> <a href="https://play.google.com/store/apps/details?id=com.ai_based_interview.mobile.app.pro"><img src="https://img.shields.io/badge/Google%20Play-414141?style=flat-square&logo=googleplay&logoColor=white" alt="Google Play"/></a> |
+| [**Knowledge Gym**](https://blue-elephants-solutions.com/wp/product-page-knowledge-gym/) | Gamified micro-learning for workforce training | AI spaced learning, AI content generation | Web, iOS, Android |
 
 <details>
-<summary><b>🌐 More client work at iRoid Solutions</b></summary>
+<summary><b>🌐 More client work at iRoid Solutions (20+ projects)</b></summary>
 <br/>
 
 | Project | Highlights |
 |---|---|
 | [**Klapty**](https://www.klapty.com/) | Virtual tour platform used by 80,000+ users, with Stripe and PayPal subscriptions |
-| [**Tika**](https://tika-app.com/) | Secure life-admin document vault used by 10,000+ Vodafone employees |
+| [**Tika**](https://tika-app.com/) | Secure life-admin document vault used by 10,000+ Vodafone employees <a href="https://apps.apple.com/us/app/tika/id6444667682"><img src="https://img.shields.io/badge/App%20Store-0D96F6?style=flat-square&logo=appstore&logoColor=white" alt="App Store"/></a> <a href="https://play.google.com/store/apps/details?id=com.blutik.mobile.app"><img src="https://img.shields.io/badge/Google%20Play-414141?style=flat-square&logo=googleplay&logoColor=white" alt="Google Play"/></a> |
 | [**EBP Game**](https://ebp-game.com/) | Game-based Evidence-Based Practice learning for nursing students |
 | [**Thinking Gym**](https://iroidsolutions.com/case-study/thinking-gym) | Student reflection and tutor feedback platform for SIT |
-| [**FBY Security Team App**](https://iroidsolutions.com/portfolio/fby-security-app) | Shift scheduling, clock in/out, payroll hours and incident reports |
+| [**FBY Security Team App**](https://iroidsolutions.com/portfolio/fby-security-app) | Shift scheduling, clock in/out, payroll hours and incident reports <a href="https://apps.apple.com/app/fby-team-schedule/id6472708910"><img src="https://img.shields.io/badge/App%20Store-0D96F6?style=flat-square&logo=appstore&logoColor=white" alt="App Store"/></a> <a href="https://play.google.com/store/apps/details?id=com.fby_security.app"><img src="https://img.shields.io/badge/Google%20Play-414141?style=flat-square&logo=googleplay&logoColor=white" alt="Google Play"/></a> |
 | [**Iuncta**](https://iuncta.io/) | Identity-based one-step checkout |
 | [**ModelThinkers**](https://iroidsolutions.com/case-study/model-thinkers) | Subscription library of decision-making playbooks |
 | [**Shopping Cart Media**](https://iroidsolutions.com/case-study/shopping-cart-media) | Paid membership app with industry news and member perks |
 | [**Workflowbee**](https://workflowbee.com/) | Amazon product research tool for sellers |
+| **Car Quotation Marketplace** | Buyers post car requirements and dealers bid, with shortlists, ratings, chat and payments (Laravel) |
+| **Reaghan Modular ERP** | Multi-company textile ERP: plug-in modules, yarn-to-fabric stock tracking, double-entry accounting |
+| **GoLocal** | Arabic/English multi-vendor e-commerce with delivery-partner API and AI product variations |
+| **Home Cooked** | Home-chef food marketplace backend, built and run solo (600+ commits) |
+| **RightSource** | AI recruitment: adaptive aptitude tests, Whisper spoken-English tests, resume parsing |
+| [**Elite Auto Parts**](https://elitewheels.com) | Five branded storefronts on one codebase, picked by hostname |
+| **Pollop** | Photo and video sharing social app backend |
+| **DJ live-streaming app** | Live DJ streams with genres, comments, likes and wallet payments |
+| **Sterling Matheson** | Vendor purchase-order request and approval workflow (Next.js, Express) |
+| **Tie Admin** | Matchmaking admin: LinkedIn profile verification, curated matches, analytics (Next.js, Supabase) |
+| [**SIT Course Catalogue**](https://sit-course-catalogue.com) | Course catalogue for Singapore Institute of Technology |
+
+</details>
+
+<details>
+<summary><b>🛠️ My own SaaS products</b></summary>
+<br/>
+
+| Product | What it does |
+|---|---|
+| **UpSteady** | Multi-tenant monitoring: uptime, SSL/TLS, security headers, OWASP-style checks, browser-journey tests, incidents and alerts |
+| **EmailGuard** | Email verification SaaS: SMTP, MX, disposable and catch-all checks, bulk CSV jobs, API keys |
+| **Cloud CCTV Storage** | Multi-tenant cloud backup for CP Plus, Dahua and Hikvision recorders over FTP/SFTP, with plan limits |
 
 </details>
 
