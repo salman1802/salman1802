@@ -172,4 +172,4 @@ I lead the web team at **[iRoid Solutions](https://iroidsolutions.com/)** in Sur
 | [**laravel-ci-cd**](https://github.com/salman1802/laravel-ci-cd) | CI/CD pipeline setup for auto-deploying Laravel apps |
 | [**git-code-reviewer**](https://github.com/salman1802/git-code-reviewer) | Automated code review for git changes |
 
-<img src="./assets/footer.svg" width="100%" alt="Thanks for visiting" />
+<a href="mailto:salman.ansari.1253218@gmail.com?subject=Hello%20Salman"><img src="./assets/footer.svg" width="100%" alt="Thanks for visiting - email Salman" /></a>
