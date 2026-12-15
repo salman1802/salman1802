@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=190&section=header&text=Salman%20Ansari&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=Web%20Team%20Leader%20%E2%80%A2%20Full-Stack%20%26%20AI%20Engineer&descSize=18&descAlignY=58" alt="Salman Ansari - Web Team Leader, Full-Stack and AI Engineer" />
+  <img src="./assets/header.svg" width="100%" alt="Salman Ansari - Web Team Leader, Full-Stack and AI Engineer" />
 </p>
 
 <p align="center">
@@ -110,4 +110,4 @@ Also: [laravel-otp](https://packagist.org/packages/iroid/laravel-otp) · [larave
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=salman1802&layout=compact&theme=transparent&hide_border=true&langs_count=6" height="165" alt="Top languages"/>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=100&section=footer" width="100%" alt=""/>
+<img src="./assets/footer.svg" width="100%" alt="Thanks for visiting" />
