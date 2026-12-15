@@ -70,8 +70,8 @@ I lead the web team at **[iRoid Solutions](https://iroidsolutions.com/)** in Sur
   <img src="https://img.shields.io/badge/Mistral-FA520F?style=for-the-badge&logo=mistralai&logoColor=white" alt="Mistral"/>
   <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain"/>
   <img src="https://img.shields.io/badge/pgvector%20%2F%20RAG-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="pgvector RAG"/>
-  <img src="https://img.shields.io/badge/Whisper%20%26%20TTS-0B0D0E?style=for-the-badge&logo=openai&logoColor=white" alt="Whisper and TTS"/>
-  <img src="https://img.shields.io/badge/MCP%20servers-000000?style=for-the-badge&logo=modelcontextprotocol&logoColor=white" alt="MCP servers"/>
+  <img src="https://img.shields.io/badge/Whisper%20%26%20TTS-10A37F?style=for-the-badge&logo=openai&logoColor=white" alt="Whisper and TTS"/>
+  <img src="https://img.shields.io/badge/MCP%20servers-4B5563?style=for-the-badge&logo=modelcontextprotocol&logoColor=white" alt="MCP servers"/>
 </p>
 
 **Engineering**
@@ -86,12 +86,14 @@ I lead the web team at **[iRoid Solutions](https://iroidsolutions.com/)** in Sur
 
 ### 📦 Open source
 
-<p>
-  <a href="https://github.com/salman1802/laravel-haversine"><img src="https://github-readme-stats.vercel.app/api/pin/?username=salman1802&repo=laravel-haversine&theme=transparent&hide_border=true" alt="laravel-haversine"/></a>
-  <a href="https://github.com/salman1802/laravel-localtimezone"><img src="https://github-readme-stats.vercel.app/api/pin/?username=salman1802&repo=laravel-localtimezone&theme=transparent&hide_border=true" alt="laravel-timezone"/></a>
-</p>
-
-Also: [laravel-otp](https://packagist.org/packages/iroid/laravel-otp) · [laravel-javascript-router](https://github.com/salman1802/laravel-javascript-router) · [laravelpwa](https://packagist.org/packages/iroid/laravelpwa) · [git-code-reviewer](https://github.com/salman1802/git-code-reviewer) · [github-vulnerability-scanner](https://github.com/salman1802/github-vulnerability-scanner)
+| Package | What it does |
+|---|---|
+| [**laravel-haversine**](https://github.com/salman1802/laravel-haversine) ⭐ 12 | Distance between coordinates with the Haversine formula, 360+ installs on [Packagist](https://packagist.org/packages/iroid/laravel-haversine) |
+| [**laravel-otp**](https://github.com/salman1802/otp-generator) | OTP generation and verification for Laravel |
+| [**laravel-timezone**](https://github.com/salman1802/laravel-localtimezone) | Convert and show dates in each user's local time zone |
+| [**laravel-javascript-router**](https://github.com/salman1802/laravel-javascript-router) | Use Laravel named routes from JavaScript |
+| [**laravelpwa**](https://github.com/salman1802/pwaPackage) | Turn a Laravel app into an installable PWA |
+| [**git-code-reviewer**](https://github.com/salman1802/git-code-reviewer) | Automated code review for git changes |
 
 ---
 
@@ -100,14 +102,5 @@ Also: [laravel-otp](https://packagist.org/packages/iroid/laravel-otp) · [larave
 - [Mastering AWS: launching an Ubuntu EC2 instance for web hosting](https://its-me.in/blog/mastering-aws-step-by-step-guide-to-launching-an-ubuntu-ec2-instance-for-web-hosting)
 - [Implementing Stripe subscriptions with webhooks in Laravel](https://its-me.in/blog/implementing-stripe-subscriptions-with-webhooks-in-laravel)
 - [Access and refresh tokens with Laravel Passport](https://its-me.in/blog/generating-access-tokens-and-refresh-tokens-with-laravel-passport)
-
----
-
-### 📊 GitHub activity
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=salman1802&theme=transparent&hide_border=true&ring=2C9CDB&fire=2C9CDB&currStreakLabel=2C9CDB" height="165" alt="GitHub streak"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=salman1802&layout=compact&theme=transparent&hide_border=true&langs_count=6" height="165" alt="Top languages"/>
-</p>
 
 <img src="./assets/footer.svg" width="100%" alt="Thanks for visiting" />
