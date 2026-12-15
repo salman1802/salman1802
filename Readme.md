@@ -28,6 +28,7 @@ I lead the web team at **[iRoid Solutions](https://iroidsolutions.com/)** in Sur
 - ☁️ Run workloads on **AWS, DigitalOcean, Contabo, Hetzner, Deutsche Telekom** and **cPanel / hPanel** hosting, plus VAPT fixes for university and enterprise apps
 - 📦 Author of open-source **Laravel packages** with 360+ installs on Packagist
 - 🎓 **MSc IT**, Dr. Babasaheb Ambedkar Open University (2026) · **BCA**, Dollyben Desai Institute of Computer and Allied Sciences (2020)
+- 🗣️ **Languages:** English (Professional), Hindi (Fluent)
 
 ---
 
