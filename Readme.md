@@ -36,7 +36,8 @@ I lead the web team at **[iRoid Solutions](https://iroidsolutions.com/)** in Sur
 | Product | What it does | AI inside |
 |---|---|---|
 | [**STRIVE Performance System**](https://blue-elephants-solutions.com/wp/product-page-strive/) | Links employee training to business KPIs | AI quiz and content generation, auto-translation, impact analysis |
-| [**AI Knowledge Assistant**](https://blue-elephants-solutions.com/wp/product-page-ai-knowledge-assistant/) | Answers questions from company documents; runs as *Communicaid* at Singapore Institute of Technology | RAG, vector search, source citations, OpenAI or Mistral |
+| [**AI Knowledge Assistant**](https://blue-elephants-solutions.com/wp/product-page-ai-knowledge-assistant/) | Answers questions from company documents and websites | RAG, vector search, source citations, OpenAI or Mistral |
+| [**Communicaid**](https://communicaid.singaporetech.edu.sg) | Communication coaching for Singapore Institute of Technology students | AI feedback on meeting transcripts against rubrics, analytics, LTI SSO |
 | [**AI Conversation Coach**](https://blue-elephants-solutions.com/wp/product-page-ai-conversation-coach/) | Practice sales, feedback and healthcare conversations | AI personas, voice in and out, D-ID talking avatars |
 | [**AI Job Interview Coach**](https://blue-elephants-solutions.com/wp/ai-job-interview-coach/) | Mock interviews for students and young professionals | 12 AI hiring-manager personas, instant feedback |
 | [**Knowledge Gym**](https://blue-elephants-solutions.com/wp/product-page-knowledge-gym/) | Gamified micro-learning for workforce training | AI spaced learning, AI content generation |
