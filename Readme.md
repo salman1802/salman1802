@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/salman-ansari-861b4819a">
-    <img src="https://readme-typing-svg.demolab.com/?lines=I+build+AI-powered+SaaS+that+ships+to+production;RAG+assistants+%E2%80%A2+AI+coaches+%E2%80%A2+voice+%26+avatars;Node.js+%E2%80%A2+Laravel+%E2%80%A2+Next.js+%E2%80%A2+LLMs;Linux+servers+%E2%80%A2+AWS+%E2%80%A2+Nginx+%E2%80%A2+Apache&font=Fira+Code&center=true&vCenter=true&width=560&height=40&size=18&color=2C9CDB&pause=1200" alt="I build AI-powered SaaS that ships to production" />
+    <img src="https://readme-typing-svg.demolab.com/?lines=I+build+AI-powered+SaaS+that+ships+to+production;RAG+assistants+%E2%80%A2+AI+coaches+%E2%80%A2+voice+%26+avatars;Node.js+%E2%80%A2+Laravel+%E2%80%A2+Next.js+%E2%80%A2+LLMs;Linux+servers+%E2%80%A2+AWS+%E2%80%A2+Docker+%E2%80%A2+CI%2FCD&font=Fira+Code&center=true&vCenter=true&width=560&height=40&size=18&color=2C9CDB&pause=1200" alt="I build AI-powered SaaS that ships to production" />
   </a>
 </p>
 
@@ -24,6 +24,7 @@ I lead the web team at **[iRoid Solutions](https://iroidsolutions.com/)** in Sur
 - 🧠 Production **generative AI**: RAG knowledge assistants, conversational AI coaches with voice and talking avatars, AI interview coaching, AI quiz and content generation, OCR pipelines
 - 🏗️ **1,600+ commits** to STRIVE, an AI performance platform; cut one page in another SIT app from **54.8 s to 1.4 s**
 - 🖥️ **System administrator** for company and client servers: Linux (Ubuntu, CentOS), Apache, Nginx, SSL, backups and hardening
+- 🔁 **Auto-deploy pipelines** with GitHub Actions (build, migrate, deploy, rollback), GitLab CI and Bitbucket Pipelines; services shipped in **Docker** containers
 - ☁️ Run workloads on **AWS, DigitalOcean, Contabo, Hetzner, Deutsche Telekom** and **cPanel / hPanel** hosting, plus VAPT fixes for university and enterprise apps
 - 📦 Author of open-source **Laravel packages** with 360+ installs on Packagist
 
@@ -74,7 +75,7 @@ I lead the web team at **[iRoid Solutions](https://iroidsolutions.com/)** in Sur
   <img src="https://img.shields.io/badge/MCP%20servers-4B5563?style=for-the-badge&logo=modelcontextprotocol&logoColor=white" alt="MCP servers"/>
 </p>
 
-**Servers and cloud**
+**Servers, cloud and DevOps**
 
 <p>
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/>
@@ -90,6 +91,12 @@ I lead the web team at **[iRoid Solutions](https://iroidsolutions.com/)** in Sur
   <img src="https://img.shields.io/badge/cPanel-FF6C2C?style=for-the-badge&logo=cpanel&logoColor=white" alt="cPanel"/>
   <img src="https://img.shields.io/badge/hPanel-673DE6?style=for-the-badge&logo=hostinger&logoColor=white" alt="hPanel"/>
   <img src="https://img.shields.io/badge/Let's%20Encrypt-003A70?style=for-the-badge&logo=letsencrypt&logoColor=white" alt="Let's Encrypt"/>
+  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions"/>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
+  <img src="https://img.shields.io/badge/Docker%20Compose-1D63ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker Compose"/>
+  <img src="https://img.shields.io/badge/GitLab%20CI-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab CI"/>
+  <img src="https://img.shields.io/badge/Bitbucket%20Pipelines-0052CC?style=for-the-badge&logo=bitbucket&logoColor=white" alt="Bitbucket Pipelines"/>
+  <img src="https://img.shields.io/badge/PM2-2B037A?style=for-the-badge&logo=pm2&logoColor=white" alt="PM2"/>
 </p>
 
 **Engineering**
@@ -111,6 +118,7 @@ I lead the web team at **[iRoid Solutions](https://iroidsolutions.com/)** in Sur
 | [**laravel-timezone**](https://github.com/salman1802/laravel-localtimezone) | Convert and show dates in each user's local time zone |
 | [**laravel-javascript-router**](https://github.com/salman1802/laravel-javascript-router) | Use Laravel named routes from JavaScript |
 | [**laravelpwa**](https://github.com/salman1802/pwaPackage) | Turn a Laravel app into an installable PWA |
+| [**laravel-ci-cd**](https://github.com/salman1802/laravel-ci-cd) | CI/CD pipeline setup for auto-deploying Laravel apps |
 | [**git-code-reviewer**](https://github.com/salman1802/git-code-reviewer) | Automated code review for git changes |
 
 <img src="./assets/footer.svg" width="100%" alt="Thanks for visiting" />
