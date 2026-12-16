@@ -3,13 +3,13 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/salman-ansari-861b4819a">
+  <a href="https://www.linkedin.com/in/salman-ansari-dev">
     <img src="https://readme-typing-svg.demolab.com/?lines=I+build+AI-powered+SaaS+that+ships+to+production;RAG+assistants+%E2%80%A2+AI+coaches+%E2%80%A2+voice+%26+avatars;Node.js+%E2%80%A2+Laravel+%E2%80%A2+Next.js+%E2%80%A2+LLMs;Linux+servers+%E2%80%A2+AWS+%E2%80%A2+Docker+%E2%80%A2+CI%2FCD&font=Fira+Code&center=true&vCenter=true&width=560&height=40&size=18&color=2C9CDB&pause=1200" alt="I build AI-powered SaaS that ships to production" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/salman-ansari-861b4819a"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://www.linkedin.com/in/salman-ansari-dev"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:salman.ansari.1253218@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://twitter.com/SalmanFarsi1253"><img src="https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white" alt="X"/></a>
 </p>
