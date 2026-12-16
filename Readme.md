@@ -103,8 +103,8 @@ I lead the web team at **[iRoid Solutions](https://iroidsolutions.com/)** in Sur
 
 | Product | What it does |
 |---|---|
+| [**Email Identity**](https://email-identity.tech-dev.in/) | Email verification SaaS: checks an address exists before you send (SMTP, MX, disposable and catch-all checks), bulk CSV jobs, API keys |
 | **UpSteady** | Multi-tenant monitoring: uptime, SSL/TLS, security headers, OWASP-style checks, browser-journey tests, incidents and alerts |
-| **EmailGuard** | Email verification SaaS: SMTP, MX, disposable and catch-all checks, bulk CSV jobs, API keys |
 | **Cloud CCTV Storage** | Multi-tenant cloud backup for CP Plus, Dahua and Hikvision recorders over FTP/SFTP, with plan limits |
 
 </details>
